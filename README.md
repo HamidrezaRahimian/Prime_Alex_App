@@ -1,5 +1,5 @@
 # Prime Alex PWA
-
+https://hamidrezarahimian.github.io/Prime_Alex_App/
 ## What it is
 A mobile-first daily RPG habit tracker with:
 - 100 XP daily system
