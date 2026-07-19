@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1020" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Prime Alex" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Prime Alex</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow" id="dateLabel">TODAY</p>
+        <h1>Prime Alex</h1>
+      </div>
+      <button class="icon-btn" id="settingsBtn" aria-label="Open settings">⚙️</button>
+    </header>
+
+    <main>
+      <section class="hero-card glass">
+        <div class="rank-row">
+          <div>
+            <span class="pill" id="rankBadge">SURVIVOR</span>
+            <h2 id="heroMessage">Build the day.</h2>
+            <p id="heroSubtext">Complete missions and earn XP.</p>
+          </div>
+          <div class="streak-box">
+            <span>🔥</span>
+            <strong id="streakValue">0</strong>
+            <small>day streak</small>
+          </div>
+        </div>
+
+        <div class="progress-wrap">
+          <div class="progress-ring" id="progressRing">
+            <div class="progress-inner">
+              <strong id="xpValue">0</strong>
+              <span>/ 100 XP</span>
+            </div>
+          </div>
+          <div class="progress-meta">
+            <div>
+              <small>LEVEL</small>
+              <strong id="levelValue">1</strong>
+            </div>
+            <div>
+              <small>COINS</small>
+              <strong id="coinValue">0</strong>
+            </div>
+            <div>
+              <small>LIFETIME XP</small>
+              <strong id="lifetimeValue">0</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="quick-actions">
+        <button class="quick-card" id="saveDayBtn">
+          <span class="quick-icon">⚡</span>
+          <span><strong>Save the Day</strong><small>Show remaining high-value missions</small></span>
+        </button>
+        <button class="quick-card" id="historyBtn">
+          <span class="quick-icon">📊</span>
+          <span><strong>History</strong><small>See your last 7 days</small></span>
+        </button>
+      </section>
+
+      <section class="section-head">
+        <div>
+          <p class="eyebrow">DAILY MISSIONS</p>
+          <h2>Today’s checklist</h2>
+        </div>
+        <button class="text-btn" id="resetBtn">Reset</button>
+      </section>
+
+      <div id="missionContainer"></div>
+    </main>
+
+    <nav class="bottom-nav">
+      <button class="nav-item active" data-view="today"><span>◉</span><small>Today</small></button>
+      <button class="nav-item" data-view="history"><span>▥</span><small>History</small></button>
+      <button class="nav-item" data-view="profile"><span>♛</span><small>Profile</small></button>
+    </nav>
+  </div>
+
+  <dialog id="modal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow" id="modalEyebrow">PRIME ALEX</p>
+          <h2 id="modalTitle">Details</h2>
+        </div>
+        <button class="icon-btn" id="closeModal">✕</button>
+      </div>
+      <div id="modalContent"></div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
